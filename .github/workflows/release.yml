@@ -36,7 +36,7 @@ jobs:
           set -e
           pkg="icingaweb2-module-traefik-${{ steps.version.outputs.version }}"
           mkdir "$pkg"
-          cp -r module.info run.php library doc README.md LICENSE.md "$pkg"/
+          cp -r module.info run.php library doc README.md CONTRIBUTING.md LICENSE.md "$pkg"/
           tar -czf "${pkg}.tar.gz" "$pkg"
 
       - name: Create GitHub release
