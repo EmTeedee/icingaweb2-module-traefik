@@ -28,6 +28,14 @@ matching it (e.g. `v1.0.1` for `Version: 1.0.1`). The
 `icingaweb2-module-traefik-<version>.tar.gz` asset containing just the
 runtime module files.
 
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md), including the rules on AI use.
+
+## AI use
+
+Parts of this project were created with AI assistance (Anthropic Claude).
+
 ## License
 
 This module is licensed under the [MIT License](LICENSE.md).
