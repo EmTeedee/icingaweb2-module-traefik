@@ -1,5 +1,5 @@
 Name: Traefik
-Version: 1.0.0
+Version: 1.0.1
 Description: Traefik API import source for Icinga Director
  Imports HTTP routers from one or more Traefik API endpoints (with optional
  HTTP Basic Auth) as Icinga Director import rows: the router's FQDN becomes
